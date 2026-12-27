@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798382241969,
+  "updatedAt": 1798389780979,
   "devices": {
     "7061cee7-754e-421d-af11-d08d53256b8f": {
-      "lastSeen": 1798382238137
+      "lastSeen": 1798389780034
     },
     "067553d7-58f8-4335-9ecb-cc2a9f7baa4f": {
       "lastSeen": 1794586407543
@@ -27,7 +27,7 @@
         "Hash Table"
       ],
       "title": "Two Sum",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "3": {
       "attempts": 3,
@@ -47,7 +47,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "11": {
       "attempts": 1,
@@ -67,7 +67,7 @@
         "Greedy"
       ],
       "title": "Container With Most Water",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "15": {
       "attempts": 2,
@@ -87,7 +87,7 @@
         "Sorting"
       ],
       "title": "3Sum",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "26": {
       "attempts": 2,
@@ -106,7 +106,7 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "31": {
       "attempts": 1,
@@ -125,7 +125,7 @@
         "Two Pointers"
       ],
       "title": "Next Permutation",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "53": {
       "attempts": 2,
@@ -145,7 +145,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "62": {
       "attempts": 1,
@@ -165,7 +165,7 @@
         "Combinatorics"
       ],
       "title": "Unique Paths",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "63": {
       "attempts": 4,
@@ -185,7 +185,7 @@
         "Matrix"
       ],
       "title": "Unique Paths II",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "64": {
       "attempts": 1,
@@ -205,7 +205,7 @@
         "Matrix"
       ],
       "title": "Minimum Path Sum",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "74": {
       "attempts": 3,
@@ -225,7 +225,7 @@
         "Matrix"
       ],
       "title": "Search a 2D Matrix",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "76": {
       "attempts": 1,
@@ -245,7 +245,7 @@
         "Sliding Window"
       ],
       "title": "Minimum Window Substring",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "120": {
       "attempts": 1,
@@ -264,7 +264,7 @@
         "Dynamic Programming"
       ],
       "title": "Triangle",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "121": {
       "attempts": 2,
@@ -283,7 +283,7 @@
         "Dynamic Programming"
       ],
       "title": "Best Time to Buy and Sell Stock",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "125": {
       "attempts": 1,
@@ -302,7 +302,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "128": {
       "attempts": 1,
@@ -322,7 +322,7 @@
         "Union-Find"
       ],
       "title": "Longest Consecutive Sequence",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "169": {
       "attempts": 1,
@@ -345,7 +345,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "189": {
       "attempts": 3,
@@ -365,7 +365,7 @@
         "Two Pointers"
       ],
       "title": "Rotate Array",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "197": {
       "attempts": 1,
@@ -383,7 +383,7 @@
         "Database"
       ],
       "title": "Rising Temperature",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "200": {
       "attempts": 1,
@@ -405,7 +405,7 @@
         "Matrix"
       ],
       "title": "Number of Islands",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "217": {
       "attempts": 3,
@@ -425,7 +425,7 @@
         "Sorting"
       ],
       "title": "Contains Duplicate",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "238": {
       "attempts": 1,
@@ -444,7 +444,7 @@
         "Prefix Sum"
       ],
       "title": "Product of Array Except Self",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "268": {
       "attempts": 1,
@@ -467,7 +467,7 @@
         "Sorting"
       ],
       "title": "Missing Number",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "283": {
       "attempts": 3,
@@ -486,7 +486,7 @@
         "Two Pointers"
       ],
       "title": "Move Zeroes",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "349": {
       "attempts": 2,
@@ -508,7 +508,7 @@
         "Sorting"
       ],
       "title": "Intersection of Two Arrays",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "387": {
       "attempts": 1,
@@ -529,7 +529,7 @@
         "Counting"
       ],
       "title": "First Unique Character in a String",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "453": {
       "attempts": 1,
@@ -548,7 +548,7 @@
         "Math"
       ],
       "title": "Minimum Moves to Equal Array Elements",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "462": {
       "attempts": 2,
@@ -568,7 +568,7 @@
         "Sorting"
       ],
       "title": "Minimum Moves to Equal Array Elements II",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "525": {
       "attempts": 1,
@@ -588,7 +588,7 @@
         "Prefix Sum"
       ],
       "title": "Contiguous Array",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "540": {
       "attempts": 1,
@@ -607,7 +607,7 @@
         "Binary Search"
       ],
       "title": "Single Element in a Sorted Array",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "584": {
       "attempts": 2,
@@ -625,7 +625,7 @@
         "Database"
       ],
       "title": "Find Customer Referee",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "595": {
       "attempts": 1,
@@ -643,7 +643,7 @@
         "Database"
       ],
       "title": "Big Countries",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "620": {
       "attempts": 1,
@@ -661,7 +661,7 @@
         "Database"
       ],
       "title": "Not Boring Movies",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "733": {
       "attempts": 1,
@@ -682,7 +682,7 @@
         "Matrix"
       ],
       "title": "Flood Fill",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "744": {
       "attempts": 2,
@@ -701,7 +701,7 @@
         "Binary Search"
       ],
       "title": "Find Smallest Letter Greater Than Target",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "994": {
       "attempts": 1,
@@ -721,7 +721,7 @@
         "Matrix"
       ],
       "title": "Rotting Oranges",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "1068": {
       "attempts": 2,
@@ -739,7 +739,7 @@
         "Database"
       ],
       "title": "Product Sales Analysis I",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "1148": {
       "attempts": 1,
@@ -757,7 +757,7 @@
         "Database"
       ],
       "title": "Article Views I",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "1378": {
       "attempts": 3,
@@ -775,7 +775,7 @@
         "Database"
       ],
       "title": "Replace Employee ID With The Unique Identifier",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "1385": {
       "attempts": 3,
@@ -796,7 +796,7 @@
         "Sorting"
       ],
       "title": "Find the Distance Value Between Two Arrays",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "1524": {
       "attempts": 3,
@@ -817,7 +817,7 @@
         "Prefix Sum"
       ],
       "title": "Number of Sub-arrays With Odd Sum",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "1581": {
       "attempts": 1,
@@ -835,7 +835,7 @@
         "Database"
       ],
       "title": "Customer Who Visited but Did Not Make Any Transactions",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "1683": {
       "attempts": 1,
@@ -853,7 +853,7 @@
         "Database"
       ],
       "title": "Invalid Tweets",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "1757": {
       "attempts": 3,
@@ -871,7 +871,7 @@
         "Database"
       ],
       "title": "Recyclable and Low Fat Products",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "2089": {
       "attempts": 1,
@@ -891,7 +891,7 @@
         "Sorting"
       ],
       "title": "Find Target Indices After Sorting Array",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "2124": {
       "attempts": 1,
@@ -909,7 +909,7 @@
         "String"
       ],
       "title": "Check if All A's Appears Before All B's",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "2243": {
       "attempts": 1,
@@ -928,7 +928,7 @@
         "Simulation"
       ],
       "title": "Calculate Digit Sum of a String",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "2409": {
       "attempts": 1,
@@ -947,7 +947,7 @@
         "String"
       ],
       "title": "Count Days Spent Together",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "2567": {
       "attempts": 1,
@@ -967,7 +967,7 @@
         "Sorting"
       ],
       "title": "Minimum Score by Changing Two Elements",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "3364": {
       "attempts": 1,
@@ -987,7 +987,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Positive Sum Subarray ",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "3551": {
       "attempts": 1,
@@ -1007,7 +1007,7 @@
         "Sorting"
       ],
       "title": "Minimum Swaps to Sort by Digit Sum",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "3665": {
       "attempts": 1,
@@ -1027,7 +1027,7 @@
         "Matrix"
       ],
       "title": "Twisted Mirror Path Count",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "3736": {
       "attempts": 1,
@@ -1046,7 +1046,7 @@
         "Math"
       ],
       "title": "Minimum Moves to Equal Array Elements III",
-      "at": 1798382238137
+      "at": 1798389780034
     },
     "4090": {
       "attempts": 4,
@@ -1062,7 +1062,7 @@
       "solutionCount": 1,
       "tags": [],
       "title": "Count Magical Substring Pairs I",
-      "at": 1798382238137
+      "at": 1798389780034
     }
   },
   "achievements": {
