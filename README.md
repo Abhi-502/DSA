@@ -40,7 +40,7 @@
 | 283 | [Move Zeroes](problems/0283-Move-Zeroes) | 🟩 Easy | `Java` | 2026-12-27 |
 | 268 | [Missing Number](problems/0268-Missing-Number) | 🟩 Easy | `Java` | 2026-12-27 |
 | 169 | [Majority Element](problems/0169-Majority-Element) | 🟩 Easy | `Java` | 2026-12-27 |
-| 26 | [Remove Duplicates from Sorted Array](problems/0026-Remove-Duplicates-from-Sorted-Array) | 🟩 Easy | `Java` | 2026-12-27 |
+| 53 | [Maximum Subarray](problems/0053-Maximum-Subarray) | 🟧 Medium | `Java` | 2026-12-27 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 29 solved</summary>
@@ -88,7 +88,7 @@
 | 11 | [Container With Most Water](problems/0011-Container-With-Most-Water) | 🟧 Medium | `Java` | 2026-10-29 |
 | 15 | [3Sum](problems/0015-3Sum) | 🟧 Medium | `Java` | 2026-10-30 |
 | 31 | [Next Permutation](problems/0031-Next-Permutation) | 🟧 Medium | `Java` | 2026-11-14 |
-| 53 | [Maximum Subarray](problems/0053-Maximum-Subarray) | 🟧 Medium | `Java` | 2026-10-29 |
+| 53 | [Maximum Subarray](problems/0053-Maximum-Subarray) | 🟧 Medium | `Java` | 2026-12-27 |
 | 62 | [Unique Paths](problems/0062-Unique-Paths) | 🟧 Medium | `Java` | 2026-10-31 |
 | 63 | [Unique Paths II](problems/0063-Unique-Paths-II) | 🟧 Medium | `Java` | 2026-10-31 |
 | 64 | [Minimum Path Sum](problems/0064-Minimum-Path-Sum) | 🟧 Medium | `Java` | 2026-10-31 |
