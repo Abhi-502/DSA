@@ -20,8 +20,6 @@
 
 </div>
 
-> **New personal best** — Runtime improved on this submission.
-
 ### HOW IT WENT
 
 | | |
