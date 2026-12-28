@@ -34,13 +34,13 @@
 | 283 | [Move Zeroes](problems/0283-Move-Zeroes) | 🟩 Easy | `Java` | 2026-12-28 |
 | 268 | [Missing Number](problems/0268-Missing-Number) | 🟩 Easy | `Java` | 2026-12-28 |
 | 169 | [Majority Element](problems/0169-Majority-Element) | 🟩 Easy | `Java` | 2026-12-28 |
+| 152 | [Maximum Product Subarray](problems/0152-Maximum-Product-Subarray) | 🟧 Medium | `Java` | 2026-12-28 |
 | 125 | [Valid Palindrome](problems/0125-Valid-Palindrome) | 🟩 Easy | `Java` | 2026-12-28 |
 | 75 | [Sort Colors](problems/0075-Sort-Colors) | 🟧 Medium | `Java` | 2026-12-28 |
 | 26 | [Remove Duplicates from Sorted Array](problems/0026-Remove-Duplicates-from-Sorted-Array) | 🟩 Easy | `Java` | 2026-12-28 |
 | 2567 | [Minimum Score by Changing Two Elements](problems/2567-Minimum-Score-by-Changing-Two-Elements) | 🟧 Medium | `Java` | 2026-12-27 |
 | 2243 | [Calculate Digit Sum of a String](problems/2243-Calculate-Digit-Sum-of-a-String) | 🟩 Easy | `Java` | 2026-12-27 |
 | 2124 | [Check if All A's Appears Before All B's](problems/2124-Check-if-All-As-Appears-Before-All-Bs) | 🟩 Easy | `Java` | 2026-12-27 |
-| 1757 | [Recyclable and Low Fat Products](problems/1757-Recyclable-and-Low-Fat-Products) | 🟩 Easy | `Oracle SQL` | 2026-12-27 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 29 solved</summary>
@@ -96,7 +96,7 @@
 | 75 | [Sort Colors](problems/0075-Sort-Colors) | 🟧 Medium | `Java` | 2026-12-28 |
 | 120 | [Triangle](problems/0120-Triangle) | 🟧 Medium | `Java` | 2026-10-31 |
 | 128 | [Longest Consecutive Sequence](problems/0128-Longest-Consecutive-Sequence) | 🟧 Medium | `Java` | 2026-11-06 |
-| 152 | [Maximum Product Subarray](problems/0152-Maximum-Product-Subarray) | 🟧 Medium | `Java` | 2026-12-27 |
+| 152 | [Maximum Product Subarray](problems/0152-Maximum-Product-Subarray) | 🟧 Medium | `Java` | 2026-12-28 |
 | 189 | [Rotate Array](problems/0189-Rotate-Array) | 🟧 Medium | `Java` | 2026-11-01 |
 | 200 | [Number of Islands](problems/0200-Number-of-Islands) | 🟧 Medium | `Java` | 2026-10-31 |
 | 238 | [Product of Array Except Self](problems/0238-Product-of-Array-Except-Self) | 🟧 Medium | `Java` | 2026-10-29 |
