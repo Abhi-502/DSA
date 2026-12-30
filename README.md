@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 15 | [3Sum](problems/0015-3Sum) | 🟧 Medium | `Java` | 2026-12-30 |
 | 2149 | [Rearrange Array Elements by Sign](problems/2149-Rearrange-Array-Elements-by-Sign) | 🟧 Medium | `Java` | 2026-12-29 |
 | 54 | [Spiral Matrix](problems/0054-Spiral-Matrix) | 🟧 Medium | `Java` | 2026-12-29 |
 | 48 | [Rotate Image](problems/0048-Rotate-Image) | 🟧 Medium | `Java` | 2026-12-29 |
@@ -40,7 +41,6 @@
 | 152 | [Maximum Product Subarray](problems/0152-Maximum-Product-Subarray) | 🟧 Medium | `Java` | 2026-12-28 |
 | 125 | [Valid Palindrome](problems/0125-Valid-Palindrome) | 🟩 Easy | `Java` | 2026-12-28 |
 | 75 | [Sort Colors](problems/0075-Sort-Colors) | 🟧 Medium | `Java` | 2026-12-28 |
-| 26 | [Remove Duplicates from Sorted Array](problems/0026-Remove-Duplicates-from-Sorted-Array) | 🟩 Easy | `Java` | 2026-12-28 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 29 solved</summary>
@@ -86,7 +86,7 @@
 |:---:|:--------|:----------:|:--------:|:----:|
 | 3 | [Longest Substring Without Repeating Characters](problems/0003-Longest-Substring-Without-Repeating-Characters) | 🟧 Medium | `Java` | 2026-10-30 |
 | 11 | [Container With Most Water](problems/0011-Container-With-Most-Water) | 🟧 Medium | `Java` | 2026-10-29 |
-| 15 | [3Sum](problems/0015-3Sum) | 🟧 Medium | `Java` | 2026-10-30 |
+| 15 | [3Sum](problems/0015-3Sum) | 🟧 Medium | `Java` | 2026-12-30 |
 | 31 | [Next Permutation](problems/0031-Next-Permutation) | 🟧 Medium | `Java` | 2026-11-14 |
 | 48 | [Rotate Image](problems/0048-Rotate-Image) | 🟧 Medium | `Java` | 2026-12-29 |
 | 53 | [Maximum Subarray](problems/0053-Maximum-Subarray) | 🟧 Medium | `Java` | 2026-12-27 |
